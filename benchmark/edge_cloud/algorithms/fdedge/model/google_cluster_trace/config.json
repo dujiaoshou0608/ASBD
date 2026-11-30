@@ -1,0 +1,192 @@
+{
+  "algorithm": "fdedge",
+  "dataset": "google_cluster_trace",
+  "config": {
+    "capacities": [
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "speeds": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "cloud_enabled": true,
+    "cloud_slots": 2,
+    "cloud_speed": 1.0,
+    "network_delay": 100.0,
+    "service_model": "fixed_duration",
+    "control_interval": 1.0,
+    "observation_delay": 0.0,
+    "observation_noise": 0.0,
+    "observation_missing": 0.0,
+    "time_scale": 100.0,
+    "horizon": null,
+    "max_events": 200000,
+    "seed": 2026,
+    "time_unit": "unverified_simulation_unit"
+  },
+  "arguments": {
+    "manifest": "benchmark\\edge_cloud\\instances_task_sweep_v2\\manifest.json",
+    "config": "train\\config.json",
+    "datasets": [
+      "eua_dataset",
+      "google_cluster_trace",
+      "alibaba_cluster_trace"
+    ],
+    "task_counts": [
+      500,
+      1000,
+      2000
+    ],
+    "scenarios": [
+      "normal",
+      "cpu",
+      "memory"
+    ],
+    "episodes": 100,
+    "validate_every": 20,
+    "device": "cpu",
+    "seed": 2026,
+    "out": "train\\outputs_fdedge",
+    "batch_size": 64,
+    "updates_per_episode": 100,
+    "replay_capacity": 50000,
+    "preflight": false
+  },
+  "train": [
+    {
+      "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\train\\N500_R000.npz",
+      "sha256": "fc380d01737a2b1b96aae11464dd44d9e95897e1ae2369e23631ad517503e042",
+      "task_n": 500
+    },
+    {
+      "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\train\\N500_R001.npz",
+      "sha256": "3f30802d68e56b92c99a3b873e650c49224666a68e206499ea4a25e0c35fd540",
+      "task_n": 500
+    },
+    {
+      "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\train\\N500_R002.npz",
+      "sha256": "31e110c7b8e8f6b0e0cd0ff7d3fb44891a0b7b74f84317bc34a5d8ebfa0aa107",
+      "task_n": 500
+    },
+    {
+      "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\train\\N1000_R000.npz",
+      "sha256": "4b4e669b0745bbeaa559816217d7a948860be5dd4eb60a0c755a2c1d0702817f",
+      "task_n": 1000
+    },
+    {
+      "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\train\\N1000_R001.npz",
+      "sha256": "dd8797e0b12f09e5d45d42ed92a82af7d4125fd2d674f718106eb5dc6b792c8c",
+      "task_n": 1000
+    },
+    {
+      "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\train\\N1000_R002.npz",
+      "sha256": "a4c12cdc0d1105cbc87979e37d4261cfc5777a1bdaf420d85e620b5c4929a503",
+      "task_n": 1000
+    },
+    {
+      "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\train\\N2000_R000.npz",
+      "sha256": "0c580127892e394345c4aaf5912636ab818c9479bf82c5394b250ce5bd577070",
+      "task_n": 2000
+    },
+    {
+      "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\train\\N2000_R001.npz",
+      "sha256": "66b84a60decba3bc0538a50ed7f2d2aa8c28ceef79638a996d26388c7ce69126",
+      "task_n": 2000
+    },
+    {
+      "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\train\\N2000_R002.npz",
+      "sha256": "a2ebd6fbc9575b3c04f2eefbd03cfef0050d585c9baa8674bce71a3d123ea04a",
+      "task_n": 2000
+    }
+  ],
+  "validation": [
+    {
+      "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\validation\\N500_R000.npz",
+      "sha256": "bc0bd7b16c051a4c37f70c02ad00ab223f4cede442095626b1a83865b9654ba9",
+      "task_n": 500
+    },
+    {
+      "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\validation\\N500_R001.npz",
+      "sha256": "d149788b7aca1ce2765b34841bc826b42532a86fa408852317d02eb1c66df29d",
+      "task_n": 500
+    },
+    {
+      "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\validation\\N500_R002.npz",
+      "sha256": "dd2037fdb64e155387adcd5fef75ebfe92d690963e2d47a655aab979ce30da50",
+      "task_n": 500
+    },
+    {
+      "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\validation\\N1000_R000.npz",
+      "sha256": "b16c523509367a4c858930a4834ec4ad8a5573602e9d54b060975acbdef46ef1",
+      "task_n": 1000
+    },
+    {
+      "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\validation\\N1000_R001.npz",
+      "sha256": "592d54b3c576e66a5d1b602c15d77928183ad93e92cc9057b1520a6ecf00fbdf",
+      "task_n": 1000
+    },
+    {
+      "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\validation\\N1000_R002.npz",
+      "sha256": "2c002f58d6169a7652f8350ca6e6ed695e13a66444f0256d797bad6664dab105",
+      "task_n": 1000
+    },
+    {
+      "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\validation\\N2000_R000.npz",
+      "sha256": "8b8dd10a74d5dca800a6452bd8532a1caeae83ddecb37328378235d5dc540aea",
+      "task_n": 2000
+    },
+    {
+      "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\validation\\N2000_R001.npz",
+      "sha256": "83f200c9f222c3ef00c6d224765669d8107adc0eef2c087ef1a90eae627a9be2",
+      "task_n": 2000
+    },
+    {
+      "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\validation\\N2000_R002.npz",
+      "sha256": "af683e6cefec0a71524af0e8fe4bd44bfe6af4eeae9f628709f075743b256b8f",
+      "task_n": 2000
+    }
+  ],
+  "common_sha256": {
+    "base.py": "690d1ee274084a023f0d60d9bdf394944fc8cdd4d6dce00904d5f1c0558dcb32",
+    "check_pressure_models.py": "555829aa735c002d1a1da8db26472164beb9aa67a43249e2650080ab416104ec",
+    "pressure_backends.py": "bf64eaa5be1e108c16cf7f813e7d4277afecdc3679c2b1e09a76ee08350dfd06",
+    "pressure_protocol.py": "3d57075f78a525f271cdb8678d30eb11a023dbf84a35491a7967be7e1becfe3c",
+    "pressure_training.py": "57d224ffe7471b5d456ccba73184be0e17ed669ec5512334d21447fde13e71fb",
+    "runner.py": "84d15f25eef459daafb04ebdbb7722928f9326107b6821956f5c18cacf7d630e",
+    "trainers.py": "4e53dad927c138028aa613e0043512c9bbbb2da029fb3a29b6271917dd6bf23b",
+    "verify_pressure.py": "46cf2d51ab1c15c3fa234038280c43f487787134cef4fc0b286c35691eebf7c7"
+  },
+  "adaptation": "feedback diffusion + discrete SAC in common cloud-edge environment; no original-paper performance claim"
+}

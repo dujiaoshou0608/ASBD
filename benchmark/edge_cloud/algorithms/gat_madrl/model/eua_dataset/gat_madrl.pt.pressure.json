@@ -1,0 +1,222 @@
+{
+  "source": "F:\\Academic Research\\TaskScheduling-EoH--main1\\train\\outputs_simple\\seed_2026\\eua_dataset\\gat_madrl\\gat_madrl.pt",
+  "sha256": "c855f09345b8a70d6ef67bb38c016ded6070e38f72e6260d0fa935359d962026",
+  "training_contract": {
+    "version": "baseline-pressure-training-v1",
+    "algorithm": "gat_madrl",
+    "dataset": "eua_dataset",
+    "environment": {
+      "capacities": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speeds": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cloud_enabled": true,
+      "cloud_slots": 2,
+      "cloud_speed": 1.0,
+      "network_delay": 100.0,
+      "service_model": "fixed_duration",
+      "control_interval": 1.0,
+      "observation_delay": 0.0,
+      "observation_noise": 0.0,
+      "observation_missing": 0.0,
+      "time_scale": 100.0,
+      "horizon": null,
+      "max_events": 200000,
+      "seed": 2026,
+      "time_unit": "unverified_simulation_unit"
+    },
+    "sizes": [
+      500,
+      1000,
+      2000
+    ],
+    "scenarios": [
+      "normal",
+      "cpu",
+      "memory"
+    ],
+    "seed": 2026,
+    "device": "cpu",
+    "runtime": {
+      "python": "3.9.23",
+      "numpy": "1.24.3",
+      "torch": "2.7.1+cu118"
+    },
+    "validate_every": 20,
+    "batch_size": 64,
+    "updates_per_episode": 16,
+    "replay_capacity": 10000,
+    "manifest_sha256": "5eec597a5b7e8a202a1b73fb957cdfe2e91438f0878e552b3d4a3cb902c55562",
+    "train": [
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v1\\eua_dataset\\train\\N500_R000.npz",
+        "sha256": "a221fe986ad7f0f1e858840befb2afa99c2257df199caef846fd61f96bc07b80",
+        "task_n": 500
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v1\\eua_dataset\\train\\N500_R001.npz",
+        "sha256": "a50a89d8a08815daf6f527e66d12b2c1ccd2668caf84e193f86a1a3e2003972b",
+        "task_n": 500
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v1\\eua_dataset\\train\\N500_R002.npz",
+        "sha256": "e744a8d71e3c692e3bd728a0cce117cb29750943b1a51d3e2873a57c8057a228",
+        "task_n": 500
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v1\\eua_dataset\\train\\N1000_R000.npz",
+        "sha256": "71301279d28a4dc3343f487bed173a9ca6a886da6eb4ac6a99064a0f35cdfad4",
+        "task_n": 1000
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v1\\eua_dataset\\train\\N1000_R001.npz",
+        "sha256": "5f571917d8cf3abf4104cc2191319d70fa04c5fcd19cb568fd4074af52f382d9",
+        "task_n": 1000
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v1\\eua_dataset\\train\\N1000_R002.npz",
+        "sha256": "1c11aea74333540cc71d903e1c763392890a055029cb86e8ca7eda3346ec0661",
+        "task_n": 1000
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v1\\eua_dataset\\train\\N2000_R000.npz",
+        "sha256": "cb6e3feb21ca89858b6e0b385aa447ba396cdaf572ed9e58082fc1599849fc37",
+        "task_n": 2000
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v1\\eua_dataset\\train\\N2000_R001.npz",
+        "sha256": "8c99426261b1126cdbab281b20d2043390b6d50df08baa09d5a2c4382f52491e",
+        "task_n": 2000
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v1\\eua_dataset\\train\\N2000_R002.npz",
+        "sha256": "cceb0d74c23754ab56da5d6cb4d0bafaa40eb27d78d5dfb5354abced51514e39",
+        "task_n": 2000
+      }
+    ],
+    "validation": [
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v1\\eua_dataset\\validation\\N500_R000.npz",
+        "sha256": "6b5439941a57542aebf30356558e039cbfeb733bfe6a86618d5db2107e8ce0c9",
+        "task_n": 500
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v1\\eua_dataset\\validation\\N500_R001.npz",
+        "sha256": "ad0703c85a1dc2fa5bffa2c8e93218cfc2c7d11d71fd77120ef933e682298e11",
+        "task_n": 500
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v1\\eua_dataset\\validation\\N500_R002.npz",
+        "sha256": "b401c7abe8d484248c59d607883e8e7db81d48e82585b35f50d75231405f5e21",
+        "task_n": 500
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v1\\eua_dataset\\validation\\N1000_R000.npz",
+        "sha256": "cdc7c3313bd6218c5b12a75444b099e55ad16a9ee8ce4e8650f92d673d6b1bf2",
+        "task_n": 1000
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v1\\eua_dataset\\validation\\N1000_R001.npz",
+        "sha256": "75f93b9ffd23210eac68b7ecc01e917e441f445f358bc737d073e82018fa722a",
+        "task_n": 1000
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v1\\eua_dataset\\validation\\N1000_R002.npz",
+        "sha256": "463c82f10529d22ac93b35b452e6a62c3015ed8cd3f81a991c58e44237582423",
+        "task_n": 1000
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v1\\eua_dataset\\validation\\N2000_R000.npz",
+        "sha256": "67415033d589002e40e3fccff093f30725d11650a44b1cbf8aef988d00b72e96",
+        "task_n": 2000
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v1\\eua_dataset\\validation\\N2000_R001.npz",
+        "sha256": "db9be8e9ad13c06a68590ec8df7506ac678154729b20dcfeab440e86eb456c98",
+        "task_n": 2000
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v1\\eua_dataset\\validation\\N2000_R002.npz",
+        "sha256": "977c8588b3785f1481936678e1e1fe088ecba1c8ba01cf5325cd5a4e49398e4d",
+        "task_n": 2000
+      }
+    ],
+    "code": {
+      "benchmark/edge_cloud/algorithms/gat_madrl/__init__.py": "4fa300f4125640f64cb9361b21705b0b70ce682a0d6f4c6a2a6e0d1ca37a0579",
+      "benchmark/edge_cloud/algorithms/gat_madrl/cloud_agent.py": "7eb2c5b20d40a1ccdffe3d65707b91bfcc1942a4bebeb3365456a8aadf2b128e",
+      "benchmark/edge_cloud/algorithms/gat_madrl/config.py": "2d5815c5a5420147b2ceea1f8599964ab2644d8f70d853d8187e4b5fedf12d96",
+      "benchmark/edge_cloud/algorithms/gat_madrl/environment.py": "53ab37821a051809b4e90d959a33025868dc664a76f8f8a38436b6ddfa0ca7b0",
+      "benchmark/edge_cloud/algorithms/gat_madrl/evaluate.py": "52fbe2372896ca85f3f3a1107c273a64b3a700a86c73e30be35b018fd1c548ec",
+      "benchmark/edge_cloud/algorithms/gat_madrl/learner.py": "a5a20c81e58594c0545950e3be99f98e24c749a06f6482cd633b4d862b7e3bfb",
+      "benchmark/edge_cloud/algorithms/gat_madrl/main.py": "255f09452e7fdbd6f756f0f1cbf22a2b9344f84ff7cd0e5ae81e642e693ba70a",
+      "benchmark/edge_cloud/algorithms/gat_madrl/networks.py": "7fa5cb6b978e224c1272a5e4bd220a81f2af9817b2f2e850c1889501cb494b4b",
+      "benchmark/edge_cloud/algorithms/gat_madrl/physics.py": "93f990d6d3d9e5566b0f0ee35f2031c3279fe5c558fb9016fbbb0b3b2c85371e",
+      "benchmark/edge_cloud/algorithms/gat_madrl/train.py": "2c1ce9c7b3097b51a84b859cabd4d009e03b8b593d099936f50f535d7423429e",
+      "benchmark/edge_cloud/algorithms/gat_madrl/verify.py": "1fccbbf2d3f386c551481d78c07548e838e3aa563a6ef9f1d943430f708e4869",
+      "benchmark/edge_cloud/experiment1/pressure_probe.py": "443b4c14443a88ec94054b050f9d890828549dbf51b5918159879a154dab0537",
+      "benchmark/edge_cloud/simenv/__init__.py": "b47dcd5b90ce99d507085525ae80d09bdcf4457c68cde414d6a3a6ac38f9fc97",
+      "benchmark/edge_cloud/simenv/config.py": "ace4f93a87825bdca78f3ae5560c3ebc86ae06fe7df98a4c2545919dc96dc85e",
+      "benchmark/edge_cloud/simenv/core.py": "9457c9d3afb84c2bd8edddbf459d02c109a56bf7ae659a971a37c177537d84a4",
+      "benchmark/edge_cloud/simenv/instances.py": "5e3d2fd55fdf3ec0fda711a30c5bde2568c9c278884b250342b8906054741c48",
+      "benchmark/edge_cloud/simenv/learned.py": "45176d2f691bed06b847fd5635baa2c5f571ddca7332f45db5e95a56d1877917",
+      "benchmark/edge_cloud/simenv/metrics.py": "d7ff02313c46718412995b58cd4f7dfaea923dca089789ad13563b2dd0eed2d1",
+      "benchmark/edge_cloud/simenv/networks.py": "825657af17e09b0037c9b08da16fb73948257572cb87c78920b9adee05966242",
+      "benchmark/edge_cloud/simenv/policies.py": "0e3a37109c2757a39f5f47d414588b770459a29e5b2383b17e54ae45a59d47cf",
+      "benchmark/edge_cloud/simenv/pso_rollout.py": "3730a4c2d806e478f2b16ef8ae7bc13b2a52a84923084547ef8e0b5df3f88b34",
+      "benchmark/edge_cloud/simenv/train.py": "6e63a8b112d253fa49c945fb7c424b6219730dfae195a66d1e508c9d67d0743a",
+      "train/common/base.py": "690d1ee274084a023f0d60d9bdf394944fc8cdd4d6dce00904d5f1c0558dcb32",
+      "train/common/check_pressure_models.py": "555829aa735c002d1a1da8db26472164beb9aa67a43249e2650080ab416104ec",
+      "train/common/pressure_backends.py": "bf64eaa5be1e108c16cf7f813e7d4277afecdc3679c2b1e09a76ee08350dfd06",
+      "train/common/pressure_protocol.py": "3d57075f78a525f271cdb8678d30eb11a023dbf84a35491a7967be7e1becfe3c",
+      "train/common/pressure_training.py": "57d224ffe7471b5d456ccba73184be0e17ed669ec5512334d21447fde13e71fb",
+      "train/common/runner.py": "84d15f25eef459daafb04ebdbb7722928f9326107b6821956f5c18cacf7d630e",
+      "train/common/trainers.py": "4e53dad927c138028aa613e0043512c9bbbb2da029fb3a29b6271917dd6bf23b",
+      "train/common/verify_pressure.py": "46cf2d51ab1c15c3fa234038280c43f487787134cef4fc0b286c35691eebf7c7",
+      "train/gat_madrl_edgecloud/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "train/gat_madrl_edgecloud/cloud_runner.py": "ba59d97c9b12923ec6e33b89ef0d96463a444ead271a4714a56c32bbc5471bc8",
+      "train/gat_madrl_edgecloud/config.py": "d768ae8911c94d13982eb75c5e35a9f9c36d3ff377997dce933f6f950be16044",
+      "train/gat_madrl_edgecloud/data.py": "237ad258b5a7398f7025d307e22d458ecfb75a694a360f4b62d991e2722b8f3e",
+      "train/gat_madrl_edgecloud/train.py": "ca1df474322327d2add46a763d3e64983bb0e2ee5a0fd5b4c1e42211045508ce",
+      "train/gat_madrl_edgecloud/verify_v2.py": "7bfd7106cadc5f2d7502ca132c9635188a48f3c9158fe93f4d988b55b573797b"
+    },
+    "selection": "balanced mean over size/scenario: (avg_response + avg_queue_wait + .25*p95_response)/time_scale",
+    "training_objective": "PSNET dual costs avg_response/makespan; GAT original cloud-v2 dense response+makespan reward",
+    "pressure": "MOSS Monitor; first two servers; 70% CPU or RAM background; middle third of arrival span; nonpreemptive",
+    "notion_source": "https://www.notion.so/41347840cfdd8084969bf13b752f2046"
+  }
+}

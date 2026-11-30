@@ -1,0 +1,301 @@
+{
+  "format": "asbd-score-v1",
+  "dataset": "google_cluster_trace",
+  "checkpoint_sha256": "2bfa1ff03adf76fe7629bcd8f2470de0037b0fb7298158ddcf657a96199704c5",
+  "environment_signature": "83422eaf4dc30090385881b5889a054ff348b17fc05565553a6689cc4c30d5ae",
+  "environment_code": {
+    "simenv/__init__.py": "b47dcd5b90ce99d507085525ae80d09bdcf4457c68cde414d6a3a6ac38f9fc97",
+    "simenv/config.py": "ace4f93a87825bdca78f3ae5560c3ebc86ae06fe7df98a4c2545919dc96dc85e",
+    "simenv/core.py": "9457c9d3afb84c2bd8edddbf459d02c109a56bf7ae659a971a37c177537d84a4",
+    "simenv/instances.py": "5e3d2fd55fdf3ec0fda711a30c5bde2568c9c278884b250342b8906054741c48",
+    "simenv/learned.py": "45176d2f691bed06b847fd5635baa2c5f571ddca7332f45db5e95a56d1877917",
+    "simenv/metrics.py": "d7ff02313c46718412995b58cd4f7dfaea923dca089789ad13563b2dd0eed2d1",
+    "simenv/networks.py": "825657af17e09b0037c9b08da16fb73948257572cb87c78920b9adee05966242",
+    "simenv/policies.py": "0e3a37109c2757a39f5f47d414588b770459a29e5b2383b17e54ae45a59d47cf",
+    "simenv/pso_rollout.py": "3730a4c2d806e478f2b16ef8ae7bc13b2a52a84923084547ef8e0b5df3f88b34",
+    "simenv/train.py": "6e63a8b112d253fa49c945fb7c424b6219730dfae195a66d1e508c9d67d0743a",
+    "experiment1/pressure_probe.py": "443b4c14443a88ec94054b050f9d890828549dbf51b5918159879a154dab0537"
+  },
+  "runtime_code": "d106e27c4a904f14215c4cf6000de63300e4b5e3f6bd505e8b7328147adfc7b6",
+  "config": {
+    "capacities": [
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "speeds": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "cloud_enabled": true,
+    "cloud_slots": 2,
+    "cloud_speed": 1.0,
+    "network_delay": 100.0,
+    "service_model": "fixed_duration",
+    "control_interval": 1.0,
+    "observation_delay": 0.0,
+    "observation_noise": 0.0,
+    "observation_missing": 0.0,
+    "time_scale": 100.0,
+    "horizon": null,
+    "max_events": 200000,
+    "seed": 2026,
+    "time_unit": "unverified_simulation_unit"
+  },
+  "options": {
+    "max_batch": 32,
+    "count_slack": 2,
+    "delay_slack": 0.05,
+    "balance_guard": true,
+    "queue_features": true
+  },
+  "episode": 40,
+  "validation_score": 1.1111353703703704,
+  "contract": {
+    "args": {
+      "manifest": "benchmark\\edge_cloud\\instances_task_sweep_v2\\manifest.json",
+      "config": "train\\config.json",
+      "datasets": [
+        "eua_dataset",
+        "google_cluster_trace"
+      ],
+      "task_counts": [
+        500,
+        1000,
+        2000
+      ],
+      "scenarios": [
+        "normal",
+        "cpu",
+        "memory"
+      ],
+      "validate_every": 20,
+      "device": "cpu",
+      "seed": 2026,
+      "batch_size": 128,
+      "replay_size": 50000,
+      "updates_per_episode": 100,
+      "warmup_episodes": 9,
+      "lr": 0.0003,
+      "gamma": 1.0,
+      "exploration_noise": 0.2,
+      "balance_weight": 0.02,
+      "count_slack": 2,
+      "delay_slack": 0.05,
+      "no_balance_guard": false,
+      "no_queue_features": false
+    },
+    "options": {
+      "max_batch": 32,
+      "count_slack": 2,
+      "delay_slack": 0.05,
+      "balance_guard": true,
+      "queue_features": true
+    },
+    "environment": {
+      "capacities": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speeds": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cloud_enabled": true,
+      "cloud_slots": 2,
+      "cloud_speed": 1.0,
+      "network_delay": 100.0,
+      "service_model": "fixed_duration",
+      "control_interval": 1.0,
+      "observation_delay": 0.0,
+      "observation_noise": 0.0,
+      "observation_missing": 0.0,
+      "time_scale": 100.0,
+      "horizon": null,
+      "max_events": 200000,
+      "seed": 2026,
+      "time_unit": "unverified_simulation_unit"
+    },
+    "environment_code": {
+      "simenv/__init__.py": "b47dcd5b90ce99d507085525ae80d09bdcf4457c68cde414d6a3a6ac38f9fc97",
+      "simenv/config.py": "ace4f93a87825bdca78f3ae5560c3ebc86ae06fe7df98a4c2545919dc96dc85e",
+      "simenv/core.py": "9457c9d3afb84c2bd8edddbf459d02c109a56bf7ae659a971a37c177537d84a4",
+      "simenv/instances.py": "5e3d2fd55fdf3ec0fda711a30c5bde2568c9c278884b250342b8906054741c48",
+      "simenv/learned.py": "45176d2f691bed06b847fd5635baa2c5f571ddca7332f45db5e95a56d1877917",
+      "simenv/metrics.py": "d7ff02313c46718412995b58cd4f7dfaea923dca089789ad13563b2dd0eed2d1",
+      "simenv/networks.py": "825657af17e09b0037c9b08da16fb73948257572cb87c78920b9adee05966242",
+      "simenv/policies.py": "0e3a37109c2757a39f5f47d414588b770459a29e5b2383b17e54ae45a59d47cf",
+      "simenv/pso_rollout.py": "3730a4c2d806e478f2b16ef8ae7bc13b2a52a84923084547ef8e0b5df3f88b34",
+      "simenv/train.py": "6e63a8b112d253fa49c945fb7c424b6219730dfae195a66d1e508c9d67d0743a",
+      "experiment1/pressure_probe.py": "443b4c14443a88ec94054b050f9d890828549dbf51b5918159879a154dab0537"
+    },
+    "train_code": {
+      "data_checks.py": "4d9707319088979aba13cbccea9d18c7df88604763ca6f9621e31b6de5d62f1e",
+      "evaluate_validation.py": "7b9c65e5098bd98cee7a3ea6a6374cf08a246346fca1ecb96340245f22abd49b",
+      "export_models.py": "12e9fedff87ae531bda456a22c8e0c78ab9707abbe33ed559895630d13d23f05",
+      "runtime.py": "adf7f26f98fe9d6c7e47d2ee9439867433f3418733054d0c9f853b8553a1db14",
+      "train.py": "36e76ab3157269e95b80569f6d8f9fe41f5eebbfd6b14a94cb5b41774bf385bc",
+      "verify.py": "71c059fca6d23133ce7073525e08533526ddf97225c73bdd3f201779a1ccaed0"
+    },
+    "runtime_code": "d63d0364d033e328cb6cd10efe5406f49bbf6d96405969a90499aeedff8b7ab3",
+    "train": [
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\train\\N500_R000.npz",
+        "sha256": "fc380d01737a2b1b96aae11464dd44d9e95897e1ae2369e23631ad517503e042"
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\train\\N500_R001.npz",
+        "sha256": "3f30802d68e56b92c99a3b873e650c49224666a68e206499ea4a25e0c35fd540"
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\train\\N500_R002.npz",
+        "sha256": "31e110c7b8e8f6b0e0cd0ff7d3fb44891a0b7b74f84317bc34a5d8ebfa0aa107"
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\train\\N1000_R000.npz",
+        "sha256": "4b4e669b0745bbeaa559816217d7a948860be5dd4eb60a0c755a2c1d0702817f"
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\train\\N1000_R001.npz",
+        "sha256": "dd8797e0b12f09e5d45d42ed92a82af7d4125fd2d674f718106eb5dc6b792c8c"
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\train\\N1000_R002.npz",
+        "sha256": "a4c12cdc0d1105cbc87979e37d4261cfc5777a1bdaf420d85e620b5c4929a503"
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\train\\N2000_R000.npz",
+        "sha256": "0c580127892e394345c4aaf5912636ab818c9479bf82c5394b250ce5bd577070"
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\train\\N2000_R001.npz",
+        "sha256": "66b84a60decba3bc0538a50ed7f2d2aa8c28ceef79638a996d26388c7ce69126"
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\train\\N2000_R002.npz",
+        "sha256": "a2ebd6fbc9575b3c04f2eefbd03cfef0050d585c9baa8674bce71a3d123ea04a"
+      }
+    ],
+    "validation": [
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\validation\\N500_R000.npz",
+        "sha256": "bc0bd7b16c051a4c37f70c02ad00ab223f4cede442095626b1a83865b9654ba9"
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\validation\\N500_R001.npz",
+        "sha256": "d149788b7aca1ce2765b34841bc826b42532a86fa408852317d02eb1c66df29d"
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\validation\\N500_R002.npz",
+        "sha256": "dd2037fdb64e155387adcd5fef75ebfe92d690963e2d47a655aab979ce30da50"
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\validation\\N1000_R000.npz",
+        "sha256": "b16c523509367a4c858930a4834ec4ad8a5573602e9d54b060975acbdef46ef1"
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\validation\\N1000_R001.npz",
+        "sha256": "592d54b3c576e66a5d1b602c15d77928183ad93e92cc9057b1520a6ecf00fbdf"
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\validation\\N1000_R002.npz",
+        "sha256": "2c002f58d6169a7652f8350ca6e6ed695e13a66444f0256d797bad6664dab105"
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\validation\\N2000_R000.npz",
+        "sha256": "8b8dd10a74d5dca800a6452bd8532a1caeae83ddecb37328378235d5dc540aea"
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\validation\\N2000_R001.npz",
+        "sha256": "83f200c9f222c3ef00c6d224765669d8107adc0eef2c087ef1a90eae627a9be2"
+      },
+      {
+        "path": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\google_cluster_trace\\validation\\N2000_R002.npz",
+        "sha256": "af683e6cefec0a71524af0e8fe4bd44bfe6af4eeae9f628709f075743b256b8f"
+      }
+    ],
+    "reward": "negative response+queue integrals/time_scale, plus telescoping N*balance_weight*edge_count_variance/(N/5); rewards sum to -N*objective",
+    "selection": "equal-weight mean across size/scenario groups of (response+queue+.25*p95)/time_scale + balance_weight*count_variance/(N/5)"
+  },
+  "inference": "deterministic actor; no exploration or training updates",
+  "formal_test_not_yet_established": true,
+  "frozen_at_utc": "2026-11-14T09:32:14.902550+00:00",
+  "deployment_train_code": {
+    "data_checks.py": "4d9707319088979aba13cbccea9d18c7df88604763ca6f9621e31b6de5d62f1e",
+    "evaluate_validation.py": "4924c9fe321501b4886672304baebca19e69560b63e2ba2843becc10856439ca",
+    "export_models.py": "4f0188c4af77152b506bdf8c3bd316781e7df227caf4cea731dae651a840bd65",
+    "runtime.py": "6081a79d78da131fc312da07606d053db813209c6a044f9971a5b3401a49252d",
+    "train.py": "913040daf296c5410f80f46a72cd4c36b25446155373827760ecc98f71d3a647",
+    "verify.py": "8fffc4f5ccf3f173b9b65ce3729432a0bae94fe7ef80535494d2f9bb71c39f40"
+  },
+  "name_migration": {
+    "dataset": "google_cluster_trace",
+    "original_checkpoint_sha256": "30458f39da4d3c4822733f66e49b18f37da880f85911e0cc178a75958b7c5373",
+    "asbd_checkpoint_sha256": "2bfa1ff03adf76fe7629bcd8f2470de0037b0fb7298158ddcf657a96199704c5",
+    "original_runtime_signature": "d63d0364d033e328cb6cd10efe5406f49bbf6d96405969a90499aeedff8b7ab3",
+    "asbd_runtime_signature": "d106e27c4a904f14215c4cf6000de63300e4b5e3f6bd505e8b7328147adfc7b6",
+    "all_actor_tensors_exactly_equal": true,
+    "original_metadata_preserved": true
+  }
+}

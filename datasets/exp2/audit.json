@@ -1,0 +1,24 @@
+{
+  "protocol": "exp2_sixstage_v2",
+  "requested_instances": 30,
+  "task_n": 2000,
+  "datasets": [
+    {
+      "dataset": "eua_dataset",
+      "source_rows": 500000,
+      "test_rows": 75000,
+      "excluded_old_task_ids": 5614,
+      "available_disjoint_windows": 33,
+      "requested": 30
+    },
+    {
+      "dataset": "google_cluster_trace",
+      "source_rows": 469451,
+      "test_rows": 70418,
+      "excluded_old_task_ids": 6000,
+      "available_disjoint_windows": 30,
+      "requested": 30
+    }
+  ],
+  "status": "ready"
+}

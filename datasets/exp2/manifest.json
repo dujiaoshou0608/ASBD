@@ -1,0 +1,1000 @@
+{
+  "protocol": "exp2_sixstage_v2",
+  "status": "ok",
+  "instances_per_dataset": 30,
+  "task_n": 2000,
+  "reference_manifest": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\manifest.json",
+  "reference_sha256": "a139d30dbe4057608d6f398c3316fd3cea34fb1221fe1fe203fe5ae9f6e7ff84",
+  "datasets": [
+    {
+      "dataset": "eua_dataset",
+      "source_type": "database",
+      "backend": "mysql",
+      "source_rows": 500000,
+      "source_sha256": "371d2fee0e5882ec5775d0d8e9c7b592d32db32886efdb100b68acaa5bc5b65a",
+      "columns": {
+        "id": "id",
+        "cpu": "cpu",
+        "io": "io",
+        "bandwidth": "bandwidth",
+        "ram": "ram",
+        "timestamp": "timestamp",
+        "duration": "duration"
+      },
+      "splits": {
+        "train": {
+          "row_range": [
+            0,
+            350000
+          ],
+          "rows": 350000,
+          "target_ratio": 0.7,
+          "actual_ratio": 0.7,
+          "raw_time_min": 1.0,
+          "raw_time_max": 350000.0
+        },
+        "validation": {
+          "row_range": [
+            350000,
+            425000
+          ],
+          "rows": 75000,
+          "target_ratio": 0.15,
+          "actual_ratio": 0.15,
+          "raw_time_min": 350001.0,
+          "raw_time_max": 425000.0
+        },
+        "test": {
+          "row_range": [
+            425000,
+            500000
+          ],
+          "rows": 75000,
+          "target_ratio": 0.15,
+          "actual_ratio": 0.15,
+          "raw_time_min": 425001.0,
+          "raw_time_max": 500000.0
+        }
+      },
+      "unique_source_ids": true,
+      "split_source_ids_disjoint": true,
+      "split_time_ranges_disjoint": true,
+      "exported_unique_source_ids_per_split": {
+        "train": 15000,
+        "validation": 14811,
+        "test": 14614
+      },
+      "exported_cross_split_id_overlap": 0,
+      "status": "verified"
+    },
+    {
+      "dataset": "google_cluster_trace",
+      "source_type": "database",
+      "backend": "mysql",
+      "source_rows": 469451,
+      "source_sha256": "48e8d2f26089f112fd1bf4db68cdaffcee9ff1d7c80ca5bfcb0cc07be12bd8b8",
+      "columns": {
+        "id": "id",
+        "cpu": "cpu",
+        "io": "io",
+        "bandwidth": "bandwidth",
+        "ram": "ram",
+        "timestamp": "timestamp",
+        "duration": "duration"
+      },
+      "splits": {
+        "train": {
+          "row_range": [
+            0,
+            328615
+          ],
+          "rows": 328615,
+          "target_ratio": 0.7,
+          "actual_ratio": 0.6999985088965621,
+          "raw_time_min": 121.0,
+          "raw_time_max": 346143.0
+        },
+        "validation": {
+          "row_range": [
+            328615,
+            399033
+          ],
+          "rows": 70418,
+          "target_ratio": 0.15,
+          "actual_ratio": 0.1500007455517189,
+          "raw_time_min": 346144.0,
+          "raw_time_max": 422775.0
+        },
+        "test": {
+          "row_range": [
+            399033,
+            469451
+          ],
+          "rows": 70418,
+          "target_ratio": 0.15,
+          "actual_ratio": 0.1500007455517189,
+          "raw_time_min": 422776.0,
+          "raw_time_max": 501236.0
+        }
+      },
+      "unique_source_ids": true,
+      "split_source_ids_disjoint": true,
+      "split_time_ranges_disjoint": true,
+      "exported_unique_source_ids_per_split": {
+        "train": 15000,
+        "validation": 14500,
+        "test": 15000
+      },
+      "exported_cross_split_id_overlap": 0,
+      "status": "verified"
+    }
+  ],
+  "files": [
+    {
+      "path": "eua_dataset/test/N2000_R000.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 0,
+      "row_range": [
+        425000,
+        427000
+      ],
+      "file_sha256": "6f760335efa5454f005d52f0845d92c3e950739cef51116d3f1522f1ff38c6f9",
+      "raw_time_min": 425001.0,
+      "raw_time_max": 427000.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R001.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 1,
+      "row_range": [
+        427000,
+        429000
+      ],
+      "file_sha256": "4e5bc9169256df8e06c956b577abdf7912d47a2e0b0c3d1d7ada43e1a5768e6c",
+      "raw_time_min": 427001.0,
+      "raw_time_max": 429000.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R002.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 2,
+      "row_range": [
+        429000,
+        431000
+      ],
+      "file_sha256": "7ea0c7d5ad5885a4d2d3c21c221e7e6000587003b945d8665fd2e8368739309d",
+      "raw_time_min": 429001.0,
+      "raw_time_max": 431000.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R003.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 3,
+      "row_range": [
+        431000,
+        433000
+      ],
+      "file_sha256": "89905b1c52a84eae230cf83657da0008a6bbd1a372a0f4f232ecc2b31ce0d7e4",
+      "raw_time_min": 431001.0,
+      "raw_time_max": 433000.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R004.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 4,
+      "row_range": [
+        436665,
+        438665
+      ],
+      "file_sha256": "b03003e04b48636aee3163947fb371114ef013858a0c22acce5a636c411251f8",
+      "raw_time_min": 436666.0,
+      "raw_time_max": 438665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R005.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 5,
+      "row_range": [
+        438665,
+        440665
+      ],
+      "file_sha256": "a937ac48d517dfff3819cbb8a9bcefdf92dd271f05c930614b6531a4c9730e93",
+      "raw_time_min": 438666.0,
+      "raw_time_max": 440665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R006.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 6,
+      "row_range": [
+        440665,
+        442665
+      ],
+      "file_sha256": "df97609c935ced2eb99b9cc8bd961c102dc833cb96f7237132c4fe05339067d3",
+      "raw_time_min": 440666.0,
+      "raw_time_max": 442665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R007.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 7,
+      "row_range": [
+        442665,
+        444665
+      ],
+      "file_sha256": "b7f526a1a1fe7969b1df4489bb6d405f5887a282679add5f61b2c80b31b6cf74",
+      "raw_time_min": 442666.0,
+      "raw_time_max": 444665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R008.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 8,
+      "row_range": [
+        444665,
+        446665
+      ],
+      "file_sha256": "eb73d84567df74fd60ab2ae675d06238523810f74ef650b0460139f364cca7db",
+      "raw_time_min": 444666.0,
+      "raw_time_max": 446665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R009.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 9,
+      "row_range": [
+        446665,
+        448665
+      ],
+      "file_sha256": "338379757b53a1af6c73d2ccbcf408dd5520265125f597d047caf71bec0c8c1a",
+      "raw_time_min": 446666.0,
+      "raw_time_max": 448665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R010.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 10,
+      "row_range": [
+        450665,
+        452665
+      ],
+      "file_sha256": "6bb810a4994fb3a72babcf57490f3094a84f387fe371c0621a528f88c184b1e6",
+      "raw_time_min": 450666.0,
+      "raw_time_max": 452665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R011.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 11,
+      "row_range": [
+        452665,
+        454665
+      ],
+      "file_sha256": "293919ec6c03b4af4f971c5e93224b519751f742f91327ea2c8764d87e1aa97b",
+      "raw_time_min": 452666.0,
+      "raw_time_max": 454665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R012.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 12,
+      "row_range": [
+        454665,
+        456665
+      ],
+      "file_sha256": "247b02500a3a21087d598a83b296823424ba8f0c885491b73ed530096d7f325e",
+      "raw_time_min": 454666.0,
+      "raw_time_max": 456665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R013.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 13,
+      "row_range": [
+        456665,
+        458665
+      ],
+      "file_sha256": "80fa181dd87726d88bd22f98f911119d814dbd0d8e7e4d431f3ecd9085d694e5",
+      "raw_time_min": 456666.0,
+      "raw_time_max": 458665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R014.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 14,
+      "row_range": [
+        458665,
+        460665
+      ],
+      "file_sha256": "2ffb5d81a3f1715424d07c1401fb51f1bbd7d19ab778e769aec819ba0d99622a",
+      "raw_time_min": 458666.0,
+      "raw_time_max": 460665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R015.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 15,
+      "row_range": [
+        460665,
+        462665
+      ],
+      "file_sha256": "49e3e510233ece6481216e0cf2f6364574f44625dd114ca3445c2c200aa23b75",
+      "raw_time_min": 460666.0,
+      "raw_time_max": 462665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R016.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 16,
+      "row_range": [
+        462665,
+        464665
+      ],
+      "file_sha256": "ab5058a4480a8356b471fff2ebecf22b63f3d3afb8a7d5fb96455ec5e500904e",
+      "raw_time_min": 462666.0,
+      "raw_time_max": 464665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R017.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 17,
+      "row_range": [
+        464665,
+        466665
+      ],
+      "file_sha256": "272755122b30ef923409a47f11a597ca3a095cdc0e01bdd1c4c48ee40cf5d41a",
+      "raw_time_min": 464666.0,
+      "raw_time_max": 466665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R018.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 18,
+      "row_range": [
+        466665,
+        468665
+      ],
+      "file_sha256": "bc24e0a756674a540564e62d7acc243c6a7daa0d1c0e5965c6044975d67a81f8",
+      "raw_time_min": 466666.0,
+      "raw_time_max": 468665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R019.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 19,
+      "row_range": [
+        468665,
+        470665
+      ],
+      "file_sha256": "15771a1c74a5f3e50df9aed2fddb38a8ff94896e7c09fe1141c88a252bec00af",
+      "raw_time_min": 468666.0,
+      "raw_time_max": 470665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R020.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 20,
+      "row_range": [
+        472665,
+        474665
+      ],
+      "file_sha256": "d258dfaa1f4221a60c7a49273cc095ea5143c30e961425cfdcafda9c754d923a",
+      "raw_time_min": 472666.0,
+      "raw_time_max": 474665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R021.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 21,
+      "row_range": [
+        474665,
+        476665
+      ],
+      "file_sha256": "121a33938ee4bc9a426d43ad31672c07911a9259c392ba9f756634a61462c92a",
+      "raw_time_min": 474666.0,
+      "raw_time_max": 476665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R022.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 22,
+      "row_range": [
+        476665,
+        478665
+      ],
+      "file_sha256": "3aa9fbb528a9f90ffd9d81dac36507b59092e8790019c52f65eeb156fe717204",
+      "raw_time_min": 476666.0,
+      "raw_time_max": 478665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R023.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 23,
+      "row_range": [
+        478665,
+        480665
+      ],
+      "file_sha256": "38f2e52defc3b5c2272b2fa6ff150f747524950d82c3ac1fb1deff7a5a59cffa",
+      "raw_time_min": 478666.0,
+      "raw_time_max": 480665.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R024.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 24,
+      "row_range": [
+        484345,
+        486345
+      ],
+      "file_sha256": "08d07990e804b00e4b23f3dec5c85889edb494256a9d4fcbe7cccd968ad86dba",
+      "raw_time_min": 484346.0,
+      "raw_time_max": 486345.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R025.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 25,
+      "row_range": [
+        486345,
+        488345
+      ],
+      "file_sha256": "04624f4ef6d21f276797b81aa0be0ecfe8055264e0cce147940138d0ebbe6407",
+      "raw_time_min": 486346.0,
+      "raw_time_max": 488345.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R026.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 26,
+      "row_range": [
+        488345,
+        490345
+      ],
+      "file_sha256": "c5b1153098b5abd968055e8938d832705ce47d6e6acd5887b3f2f02a0608c57c",
+      "raw_time_min": 488346.0,
+      "raw_time_max": 490345.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R027.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 27,
+      "row_range": [
+        490345,
+        492345
+      ],
+      "file_sha256": "20d4f1d5f89c521926ed3fcabf97e10bc5d4363dbe9e2578879ad22e83da37cc",
+      "raw_time_min": 490346.0,
+      "raw_time_max": 492345.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R028.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 28,
+      "row_range": [
+        492345,
+        494345
+      ],
+      "file_sha256": "716f65038e7edc2ac9d891f59f93d4a9041736cb2e830afac26354465e472ccb",
+      "raw_time_min": 492346.0,
+      "raw_time_max": 494345.0
+    },
+    {
+      "path": "eua_dataset/test/N2000_R029.npz",
+      "dataset": "eua_dataset",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 29,
+      "row_range": [
+        496345,
+        498345
+      ],
+      "file_sha256": "5dee30d0fa87cf56f8ec1b0c873968cd10a742479a676ff9c62716f74897ce8f",
+      "raw_time_min": 496346.0,
+      "raw_time_max": 498345.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R000.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 0,
+      "row_range": [
+        399033,
+        401033
+      ],
+      "file_sha256": "7f75965acd5997afe0c8b14003c9d9c48d89958c7f94134707ef632af90b472e",
+      "raw_time_min": 422776.0,
+      "raw_time_max": 425668.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R001.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 1,
+      "row_range": [
+        401033,
+        403033
+      ],
+      "file_sha256": "d1040eb92cd659431291d4fb1ead7552934346069ff0db623c62faf648a9fe18",
+      "raw_time_min": 425670.0,
+      "raw_time_max": 427761.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R002.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 2,
+      "row_range": [
+        403034,
+        405034
+      ],
+      "file_sha256": "cbcd002bf53578a3f71ad7a15635a6eac18b71ee7e673b739502d3d04a0d64fb",
+      "raw_time_min": 427766.0,
+      "raw_time_max": 430168.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R003.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 3,
+      "row_range": [
+        405034,
+        407034
+      ],
+      "file_sha256": "d8752f283f5e5820c2fe3dbaa0277ccf52aa92d0a14d1721d2d05bb9ec3e757d",
+      "raw_time_min": 430171.0,
+      "raw_time_max": 432234.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R004.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 4,
+      "row_range": [
+        410419,
+        412419
+      ],
+      "file_sha256": "6370aacf638029f3c3d820eb87450aa6d9463de27db6394194542345ecd24ec6",
+      "raw_time_min": 435990.0,
+      "raw_time_max": 437704.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R005.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 5,
+      "row_range": [
+        412421,
+        414421
+      ],
+      "file_sha256": "8a88eb8f79546353a9e9bcefc588f4a1a784af47c7dd0c3098c55da4f5302216",
+      "raw_time_min": 437706.0,
+      "raw_time_max": 439387.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R006.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 6,
+      "row_range": [
+        414421,
+        416421
+      ],
+      "file_sha256": "31d24418efeb30f9882381b15e164b6741f33b600df17974351ae7ce67a30c44",
+      "raw_time_min": 439389.0,
+      "raw_time_max": 441491.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R007.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 7,
+      "row_range": [
+        416422,
+        418422
+      ],
+      "file_sha256": "efb40350fb31f8bbace7fc9d644002a502d5ad2141ef3a566a80bcfba061c840",
+      "raw_time_min": 441496.0,
+      "raw_time_max": 443461.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R008.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 8,
+      "row_range": [
+        418422,
+        420422
+      ],
+      "file_sha256": "fdb15ae90a2834f079153c04d278ec549f2641e9ffcb31eca3d34f8bd5069af2",
+      "raw_time_min": 443463.0,
+      "raw_time_max": 445612.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R009.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 9,
+      "row_range": [
+        420422,
+        422422
+      ],
+      "file_sha256": "1bb4d9649cc94d4ff061db243682de123f97aab6825b07d94c434b2c317baa8d",
+      "raw_time_min": 445615.0,
+      "raw_time_max": 447467.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R010.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 10,
+      "row_range": [
+        422422,
+        424422
+      ],
+      "file_sha256": "fc50131360c26f77e4372e6bb60d114e129c21c505e4877b516a964955acbfb4",
+      "raw_time_min": 447468.0,
+      "raw_time_max": 448924.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R011.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 11,
+      "row_range": [
+        424422,
+        426422
+      ],
+      "file_sha256": "d201f9584951d97dd9849aceb7e9daa7e3464b50aa405b8a6fd70169f889616e",
+      "raw_time_min": 448925.0,
+      "raw_time_max": 450155.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R012.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 12,
+      "row_range": [
+        426424,
+        428424
+      ],
+      "file_sha256": "abdaf661df03c56485eee0d5f98aa413ccc4e1cd44bea36453b35150470d9262",
+      "raw_time_min": 450156.0,
+      "raw_time_max": 451525.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R013.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 13,
+      "row_range": [
+        428425,
+        430425
+      ],
+      "file_sha256": "8956d33441934354d585cab80a2da62442adeef81eb76da9a275e9f1a680c4a4",
+      "raw_time_min": 451526.0,
+      "raw_time_max": 453131.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R014.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 14,
+      "row_range": [
+        430427,
+        432427
+      ],
+      "file_sha256": "decc0e1b4c29ab6a1f02461d29d7b1ccb9c9f2142c62f0b791c4bad59eb6b7b6",
+      "raw_time_min": 453137.0,
+      "raw_time_max": 455522.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R015.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 15,
+      "row_range": [
+        432427,
+        434427
+      ],
+      "file_sha256": "296b5aa4a41ad96f224cf844cfcafdc188f0b1267ec6ae2a94dfa5e37f5687dd",
+      "raw_time_min": 455523.0,
+      "raw_time_max": 457890.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R016.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 16,
+      "row_range": [
+        434428,
+        436428
+      ],
+      "file_sha256": "5225ae9a1ae3ad11ba8e7c29f5959b52d9247a1c51df0dea16ea8364ad8c39b0",
+      "raw_time_min": 457893.0,
+      "raw_time_max": 460566.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R017.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 17,
+      "row_range": [
+        436433,
+        438433
+      ],
+      "file_sha256": "0d817cc2468ae9e25b14fbcb93c8ea382614f81d45c3e534fca13b6298eaa957",
+      "raw_time_min": 460570.0,
+      "raw_time_max": 463140.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R018.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 18,
+      "row_range": [
+        438434,
+        440434
+      ],
+      "file_sha256": "b04476656adcf58ae306dfbee0c5670f9a8befdd4039eefc5aec0fd49de067b1",
+      "raw_time_min": 463141.0,
+      "raw_time_max": 465649.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R019.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 19,
+      "row_range": [
+        440434,
+        442434
+      ],
+      "file_sha256": "bd713b98d554c141e0beddd3ef231d6d8a0b16b75aac9ae3da30125746878b8b",
+      "raw_time_min": 465651.0,
+      "raw_time_max": 468018.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R020.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 20,
+      "row_range": [
+        442434,
+        444434
+      ],
+      "file_sha256": "bccf1e51a1107e35c1756ca122e4fc113df0296fc8f61d0ab1f7a421b8d19a9c",
+      "raw_time_min": 468021.0,
+      "raw_time_max": 470502.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R021.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 21,
+      "row_range": [
+        444434,
+        446434
+      ],
+      "file_sha256": "522291135074ceb8bee759817ce24a4b50dbeed1ac53b6d4dcb184a61845fbb9",
+      "raw_time_min": 470505.0,
+      "raw_time_max": 473184.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R022.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 22,
+      "row_range": [
+        446458,
+        448458
+      ],
+      "file_sha256": "b3a4737f1d1e0c76202792f0dc373df4a7038a2e1253611f5b618b0ba4698a61",
+      "raw_time_min": 473191.0,
+      "raw_time_max": 475013.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R023.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 23,
+      "row_range": [
+        448461,
+        450461
+      ],
+      "file_sha256": "e9f895484f003da675164015ddba6890fd3dfcd8c8fe02cca7b060cb08b9991d",
+      "raw_time_min": 475014.0,
+      "raw_time_max": 476377.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R024.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 24,
+      "row_range": [
+        450461,
+        452461
+      ],
+      "file_sha256": "11bbd0a46711c626f02b3ca49551c0a116b7297a4a52d4dfb5f2d6b9ddcbb61c",
+      "raw_time_min": 476378.0,
+      "raw_time_max": 477901.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R025.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 25,
+      "row_range": [
+        452463,
+        454463
+      ],
+      "file_sha256": "33056797fa4b877408f5cd7ba253dcf952583b30b47e9e81f8ca776f6f362e9e",
+      "raw_time_min": 477903.0,
+      "raw_time_max": 480008.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R026.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 26,
+      "row_range": [
+        456504,
+        458504
+      ],
+      "file_sha256": "100fc5f10fa7c18a3a03a361e0f68cd5110767ddbd58a45c9883b1682100ca4d",
+      "raw_time_min": 482898.0,
+      "raw_time_max": 485502.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R027.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 27,
+      "row_range": [
+        462296,
+        464296
+      ],
+      "file_sha256": "1b0baee7d29d5671a0dac265521322f6f00cc5b4ec21ab0e9b05fbf9a232cbba",
+      "raw_time_min": 490457.0,
+      "raw_time_max": 493407.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R028.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 28,
+      "row_range": [
+        464296,
+        466296
+      ],
+      "file_sha256": "8ed106cf602b15285d7d559dbfa061285541d38ea1379d22be01ae61bc8c3316",
+      "raw_time_min": 493417.0,
+      "raw_time_max": 496325.0
+    },
+    {
+      "path": "google_cluster_trace/test/N2000_R029.npz",
+      "dataset": "google_cluster_trace",
+      "split": "test",
+      "task_n": 2000,
+      "run_index": 29,
+      "row_range": [
+        466297,
+        468297
+      ],
+      "file_sha256": "47fe043435d12516fbc737baf32bd4338488a3681bbf3f6cd4a89f0ca2c3e173",
+      "raw_time_min": 496328.0,
+      "raw_time_max": 499251.0
+    }
+  ],
+  "audit": {
+    "protocol": "exp2_sixstage_v2",
+    "requested_instances": 30,
+    "task_n": 2000,
+    "datasets": [
+      {
+        "dataset": "eua_dataset",
+        "source_rows": 500000,
+        "test_rows": 75000,
+        "excluded_old_task_ids": 5614,
+        "available_disjoint_windows": 33,
+        "requested": 30
+      },
+      {
+        "dataset": "google_cluster_trace",
+        "source_rows": 469451,
+        "test_rows": 70418,
+        "excluded_old_task_ids": 6000,
+        "available_disjoint_windows": 30,
+        "requested": 30
+      }
+    ],
+    "status": "ready"
+  },
+  "within_split_partial_overlap_allowed": false,
+  "independence_claimed": false
+}

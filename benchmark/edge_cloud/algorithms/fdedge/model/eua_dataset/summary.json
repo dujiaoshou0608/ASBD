@@ -1,0 +1,2896 @@
+{
+  "status": "completed",
+  "dataset": "eua_dataset",
+  "best_episode": 20,
+  "updates": 10000,
+  "train_instances_seen": 9,
+  "train_instances_total": 9,
+  "validation": {
+    "score": 1.0979446296296291,
+    "instances": [
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N500_R000.npz",
+        "scenario": "normal",
+        "score": 0.6590449999999999,
+        "metrics": {
+          "task_count": 500,
+          "completed": 500,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 36.114,
+          "p95_response": 116.04999999999995,
+          "avg_queue_wait": 0.778,
+          "makespan": 600.0,
+          "observation_end": 600.0,
+          "resource_utilization": [
+            0.6242299999999995,
+            0.024941258887999987,
+            0.04516618943550001,
+            0.0023726290880466674
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.6153500000000008,
+              0.02028812077666662,
+              0.04114481406933332,
+              0.0023744218849333417
+            ],
+            [
+              0.5964666666666661,
+              0.026266514026666604,
+              0.05735463761166657,
+              0.002640862817499998
+            ],
+            [
+              0.6378999999999984,
+              0.02554251806000006,
+              0.04434991978666669,
+              0.0021377882752000033
+            ],
+            [
+              0.6250166666666669,
+              0.026496563481666614,
+              0.03997796461316683,
+              0.0024393237380000003
+            ],
+            [
+              0.6464166666666655,
+              0.02611257809500003,
+              0.043003611096666616,
+              0.002270748724599994
+            ]
+          ],
+          "task_count_variance": 4.639999999999999,
+          "cloud_ratio": 0.054,
+          "edge_ratio": 0.946,
+          "policy_update_ms_total": 0,
+          "decision_calls": 500,
+          "decision_ms_mean": 2.3666979999989053,
+          "decision_ms_total": 1183.3489999994526,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": null,
+          "realized_background_area": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.0,
+          "injected": false
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N500_R000.npz",
+        "scenario": "cpu",
+        "score": 1.3023599999999995,
+        "metrics": {
+          "task_count": 500,
+          "completed": 500,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 53.136,
+          "p95_response": 253.19999999999982,
+          "avg_queue_wait": 13.8,
+          "makespan": 861.0,
+          "observation_end": 861.0,
+          "resource_utilization": [
+            0.46161672473867565,
+            0.01662045760627178,
+            0.030083418386643405,
+            0.0015743756272102213
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.4697328687572586,
+              0.011927730535423953,
+              0.02210946832473867,
+              0.0012302334976306627
+            ],
+            [
+              0.4645644599303126,
+              0.015311421318234602,
+              0.034123262783972076,
+              0.001547712810801395
+            ],
+            [
+              0.46121951219512214,
+              0.020051211439024417,
+              0.031002388918699164,
+              0.0015839732695934977
+            ],
+            [
+              0.45754936120789663,
+              0.018098572002322854,
+              0.0321943438105691,
+              0.001812362626132405
+            ],
+            [
+              0.455017421602788,
+              0.01771335273635307,
+              0.03098762809523804,
+              0.0016975959318931465
+            ]
+          ],
+          "task_count_variance": 141.04000000000002,
+          "cloud_ratio": 0.094,
+          "edge_ratio": 0.906,
+          "policy_update_ms_total": 0,
+          "decision_calls": 500,
+          "decision_ms_mean": 2.5685467999996945,
+          "decision_ms_total": 1284.2733999998472,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": {
+            "start": 166,
+            "end": 332,
+            "servers": [
+              0,
+              1
+            ],
+            "resource": 0,
+            "fraction": 0.7,
+            "window": 41
+          },
+          "realized_background_area": [
+            [
+              113.9000000000003,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              109.1000000000003,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.7,
+          "injected": true
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N500_R000.npz",
+        "scenario": "memory",
+        "score": 0.6590449999999999,
+        "metrics": {
+          "task_count": 500,
+          "completed": 500,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 36.114,
+          "p95_response": 116.04999999999995,
+          "avg_queue_wait": 0.778,
+          "makespan": 600.0,
+          "observation_end": 600.0,
+          "resource_utilization": [
+            0.6242299999999995,
+            0.024941258887999987,
+            0.04516618943550001,
+            0.07983929575471346
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.6153500000000008,
+              0.02028812077666662,
+              0.04114481406933332,
+              0.1960410885516006
+            ],
+            [
+              0.5964666666666661,
+              0.026266514026666604,
+              0.05735463761166657,
+              0.19630752948416672
+            ],
+            [
+              0.6378999999999984,
+              0.02554251806000006,
+              0.04434991978666669,
+              0.0021377882752000033
+            ],
+            [
+              0.6250166666666669,
+              0.026496563481666614,
+              0.03997796461316683,
+              0.0024393237380000003
+            ],
+            [
+              0.6464166666666655,
+              0.02611257809500003,
+              0.043003611096666616,
+              0.002270748724599994
+            ]
+          ],
+          "task_count_variance": 4.639999999999999,
+          "cloud_ratio": 0.054,
+          "edge_ratio": 0.946,
+          "policy_update_ms_total": 0,
+          "decision_calls": 500,
+          "decision_ms_mean": 2.7218865999957416,
+          "decision_ms_total": 1360.9432999978708,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": {
+            "start": 166,
+            "end": 332,
+            "servers": [
+              0,
+              1
+            ],
+            "resource": 3,
+            "fraction": 0.7,
+            "window": 41
+          },
+          "realized_background_area": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              116.20000000000032
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              116.20000000000032
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.7,
+          "injected": true
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N500_R001.npz",
+        "scenario": "normal",
+        "score": 0.46143999999999996,
+        "metrics": {
+          "task_count": 500,
+          "completed": 500,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 33.532,
+          "p95_response": 50.0,
+          "avg_queue_wait": 0.112,
+          "makespan": 640.0,
+          "observation_end": 640.0,
+          "resource_utilization": [
+            0.5857156250000006,
+            0.022314519196874986,
+            0.04157021043537503,
+            0.0021598809832346884
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.5841875000000014,
+              0.020485266259375037,
+              0.03919224123218753,
+              0.001822713651017186
+            ],
+            [
+              0.5613750000000011,
+              0.022772124954687528,
+              0.0421314358289062,
+              0.0022167863268750003
+            ],
+            [
+              0.6087968750000001,
+              0.025207577448437397,
+              0.04233068942656253,
+              0.0024187906235937522
+            ],
+            [
+              0.5690156249999996,
+              0.020047898746874987,
+              0.03620090016109377,
+              0.0020147936468749993
+            ],
+            [
+              0.6052031250000007,
+              0.02305972857499998,
+              0.04799578552812511,
+              0.0023263206678125043
+            ]
+          ],
+          "task_count_variance": 18.0,
+          "cloud_ratio": 0.04,
+          "edge_ratio": 0.96,
+          "policy_update_ms_total": 0,
+          "decision_calls": 500,
+          "decision_ms_mean": 2.0218990000012127,
+          "decision_ms_total": 1010.9495000006063,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": null,
+          "realized_background_area": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.0,
+          "injected": false
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N500_R001.npz",
+        "scenario": "cpu",
+        "score": 0.9825949999999992,
+        "metrics": {
+          "task_count": 500,
+          "completed": 500,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 46.146,
+          "p95_response": 174.34999999999968,
+          "avg_queue_wait": 8.526,
+          "makespan": 799.0,
+          "observation_end": 799.0,
+          "resource_utilization": [
+            0.4973266583229042,
+            0.017101804328911153,
+            0.032076575378022575,
+            0.0016318000899501889
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.4967834793491877,
+              0.014098853351689639,
+              0.026857608695369288,
+              0.0012129475139561932
+            ],
+            [
+              0.48419274092615955,
+              0.01493331341051319,
+              0.026865537044430555,
+              0.001361579106633292
+            ],
+            [
+              0.5005131414267826,
+              0.020074144754693348,
+              0.03446186761952443,
+              0.0019459461823529455
+            ],
+            [
+              0.4865957446808509,
+              0.01743277122778474,
+              0.03133161776983733,
+              0.0016363540520650803
+            ],
+            [
+              0.51854818523154,
+              0.018969938899874857,
+              0.04086624576095128,
+              0.0020021735947434328
+            ]
+          ],
+          "task_count_variance": 137.35999999999999,
+          "cloud_ratio": 0.082,
+          "edge_ratio": 0.918,
+          "policy_update_ms_total": 0,
+          "decision_calls": 500,
+          "decision_ms_mean": 2.678043800001433,
+          "decision_ms_total": 1339.0219000007164,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": {
+            "start": 166,
+            "end": 332,
+            "servers": [
+              0,
+              1
+            ],
+            "resource": 0,
+            "fraction": 0.7,
+            "window": 41
+          },
+          "realized_background_area": [
+            [
+              111.84000000000029,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              112.6600000000003,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.7,
+          "injected": true
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N500_R001.npz",
+        "scenario": "memory",
+        "score": 0.46143999999999996,
+        "metrics": {
+          "task_count": 500,
+          "completed": 500,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 33.532,
+          "p95_response": 50.0,
+          "avg_queue_wait": 0.112,
+          "makespan": 640.0,
+          "observation_end": 640.0,
+          "resource_utilization": [
+            0.5857156250000006,
+            0.022314519196874986,
+            0.04157021043537503,
+            0.07478488098323467
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.5841875000000014,
+              0.020485266259375037,
+              0.03919224123218753,
+              0.18338521365101704
+            ],
+            [
+              0.5613750000000011,
+              0.022772124954687528,
+              0.0421314358289062,
+              0.18377928632687504
+            ],
+            [
+              0.6087968750000001,
+              0.025207577448437397,
+              0.04233068942656253,
+              0.0024187906235937522
+            ],
+            [
+              0.5690156249999996,
+              0.020047898746874987,
+              0.03620090016109377,
+              0.0020147936468749993
+            ],
+            [
+              0.6052031250000007,
+              0.02305972857499998,
+              0.04799578552812511,
+              0.0023263206678125043
+            ]
+          ],
+          "task_count_variance": 18.0,
+          "cloud_ratio": 0.04,
+          "edge_ratio": 0.96,
+          "policy_update_ms_total": 0,
+          "decision_calls": 500,
+          "decision_ms_mean": 2.477613999999903,
+          "decision_ms_total": 1238.8069999999516,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": {
+            "start": 166,
+            "end": 332,
+            "servers": [
+              0,
+              1
+            ],
+            "resource": 3,
+            "fraction": 0.7,
+            "window": 41
+          },
+          "realized_background_area": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              116.20000000000032
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              116.20000000000032
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.7,
+          "injected": true
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N500_R002.npz",
+        "scenario": "normal",
+        "score": 0.6794949999999997,
+        "metrics": {
+          "task_count": 500,
+          "completed": 500,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 36.742,
+          "p95_response": 120.14999999999986,
+          "avg_queue_wait": 1.17,
+          "makespan": 691.0,
+          "observation_end": 691.0,
+          "resource_utilization": [
+            0.5406570188133145,
+            0.020579704837105646,
+            0.039787039185400865,
+            0.002077027229814761
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.5701591895803191,
+              0.021146242824891477,
+              0.04007843669256143,
+              0.0022765555557163553
+            ],
+            [
+              0.5216497829233004,
+              0.020661450082489145,
+              0.03481980014037628,
+              0.0019426801861070903
+            ],
+            [
+              0.5695079594790171,
+              0.021633206693198258,
+              0.046860946840810415,
+              0.001975442383198261
+            ],
+            [
+              0.5330680173661361,
+              0.019994420736613592,
+              0.03725654040376273,
+              0.0021129458095513714
+            ],
+            [
+              0.5089001447177998,
+              0.019463203848335747,
+              0.03991947184949349,
+              0.0020775122145007263
+            ]
+          ],
+          "task_count_variance": 26.24,
+          "cloud_ratio": 0.056,
+          "edge_ratio": 0.944,
+          "policy_update_ms_total": 0,
+          "decision_calls": 500,
+          "decision_ms_mean": 2.8511291999993773,
+          "decision_ms_total": 1425.5645999996887,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": null,
+          "realized_background_area": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.0,
+          "injected": false
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N500_R002.npz",
+        "scenario": "cpu",
+        "score": 1.5277499999999997,
+        "metrics": {
+          "task_count": 500,
+          "completed": 500,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 58.936,
+          "p95_response": 301.0999999999999,
+          "avg_queue_wait": 18.564,
+          "makespan": 988.0,
+          "observation_end": 988.0,
+          "resource_utilization": [
+            0.3966012145748985,
+            0.013651513206923076,
+            0.02660290071610525,
+            0.0013895063050829957
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.41524291497975657,
+              0.011146948328947352,
+              0.020985670680161893,
+              0.001229971305364373
+            ],
+            [
+              0.40224696356275264,
+              0.011279363042510121,
+              0.019586338400809724,
+              0.0010535635124493932
+            ],
+            [
+              0.400566801619433,
+              0.01509415833299592,
+              0.03387152431983803,
+              0.00155648135284413
+            ],
+            [
+              0.38446356275303706,
+              0.016481571597166025,
+              0.026640207264736843,
+              0.0014668574575910935
+            ],
+            [
+              0.38048582995951324,
+              0.01425552473299597,
+              0.031930762914979746,
+              0.0016406578971659893
+            ]
+          ],
+          "task_count_variance": 199.44,
+          "cloud_ratio": 0.104,
+          "edge_ratio": 0.896,
+          "policy_update_ms_total": 0,
+          "decision_calls": 500,
+          "decision_ms_mean": 2.5318573999952605,
+          "decision_ms_total": 1265.9286999976302,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": {
+            "start": 166,
+            "end": 332,
+            "servers": [
+              0,
+              1
+            ],
+            "resource": 0,
+            "fraction": 0.7,
+            "window": 41
+          },
+          "realized_background_area": [
+            [
+              111.65000000000029,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              107.01000000000028,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.7,
+          "injected": true
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N500_R002.npz",
+        "scenario": "memory",
+        "score": 0.6794949999999997,
+        "metrics": {
+          "task_count": 500,
+          "completed": 500,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 36.742,
+          "p95_response": 120.14999999999986,
+          "avg_queue_wait": 1.17,
+          "makespan": 691.0,
+          "observation_end": 691.0,
+          "resource_utilization": [
+            0.5406570188133145,
+            0.020579704837105646,
+            0.039787039185400865,
+            0.0693418608043445
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.5701591895803191,
+              0.021146242824891477,
+              0.04007843669256143,
+              0.1704386394920405
+            ],
+            [
+              0.5216497829233004,
+              0.020661450082489145,
+              0.03481980014037628,
+              0.1701047641224317
+            ],
+            [
+              0.5695079594790171,
+              0.021633206693198258,
+              0.046860946840810415,
+              0.001975442383198261
+            ],
+            [
+              0.5330680173661361,
+              0.019994420736613592,
+              0.03725654040376273,
+              0.0021129458095513714
+            ],
+            [
+              0.5089001447177998,
+              0.019463203848335747,
+              0.03991947184949349,
+              0.0020775122145007263
+            ]
+          ],
+          "task_count_variance": 26.24,
+          "cloud_ratio": 0.056,
+          "edge_ratio": 0.944,
+          "policy_update_ms_total": 0,
+          "decision_calls": 500,
+          "decision_ms_mean": 2.1864891999953215,
+          "decision_ms_total": 1093.2445999976608,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": {
+            "start": 166,
+            "end": 332,
+            "servers": [
+              0,
+              1
+            ],
+            "resource": 3,
+            "fraction": 0.7,
+            "window": 41
+          },
+          "realized_background_area": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              116.20000000000032
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              116.20000000000032
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.7,
+          "injected": true
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N1000_R000.npz",
+        "scenario": "normal",
+        "score": 0.47567,
+        "metrics": {
+          "task_count": 1000,
+          "completed": 1000,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 34.767,
+          "p95_response": 50.0,
+          "avg_queue_wait": 0.3,
+          "makespan": 1123.0,
+          "observation_end": 1123.0,
+          "resource_utilization": [
+            0.6691576135351751,
+            0.02546347753830811,
+            0.048273087211973265,
+            0.002569294457282815
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.6574265360641154,
+              0.02627240541228849,
+              0.04696532232341927,
+              0.0025925585813802296
+            ],
+            [
+              0.6279252003561923,
+              0.023637341719145142,
+              0.04901267045621557,
+              0.0024484055840828145
+            ],
+            [
+              0.6991273374888717,
+              0.02600310072395372,
+              0.04921175029715062,
+              0.0027259323409261
+            ],
+            [
+              0.6460463045414064,
+              0.022885573026714182,
+              0.044191091642920545,
+              0.002334630473168301
+            ],
+            [
+              0.7152626892252891,
+              0.028518966809439033,
+              0.05198460134016034,
+              0.0027449453068566303
+            ]
+          ],
+          "task_count_variance": 49.440000000000005,
+          "cloud_ratio": 0.048,
+          "edge_ratio": 0.952,
+          "policy_update_ms_total": 0,
+          "decision_calls": 1000,
+          "decision_ms_mean": 2.187838900000088,
+          "decision_ms_total": 2187.838900000088,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": null,
+          "realized_background_area": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.0,
+          "injected": false
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N1000_R000.npz",
+        "scenario": "cpu",
+        "score": 2.165449999999998,
+        "metrics": {
+          "task_count": 1000,
+          "completed": 1000,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 71.606,
+          "p95_response": 450.7999999999993,
+          "avg_queue_wait": 32.239,
+          "makespan": 1700.0,
+          "observation_end": 1700.0,
+          "resource_utilization": [
+            0.46471176470588355,
+            0.015917182704188244,
+            0.029883827333556445,
+            0.0016065796378321178
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.4711176470588239,
+              0.014707411098823571,
+              0.024818798514117685,
+              0.0014072156268352888
+            ],
+            [
+              0.4570411764705904,
+              0.010873403353294122,
+              0.02445903541776465,
+              0.0011882123830147114
+            ],
+            [
+              0.4755882352941182,
+              0.018504722775294104,
+              0.03339115640166466,
+              0.001887436097800001
+            ],
+            [
+              0.4431647058823538,
+              0.01629778226941176,
+              0.031714491475999924,
+              0.0016508972526282386
+            ],
+            [
+              0.4766470588235315,
+              0.019202594024117677,
+              0.0350356548582353,
+              0.0018991368288823484
+            ]
+          ],
+          "task_count_variance": 981.04,
+          "cloud_ratio": 0.097,
+          "edge_ratio": 0.903,
+          "policy_update_ms_total": 0,
+          "decision_calls": 1000,
+          "decision_ms_mean": 2.5132924999998068,
+          "decision_ms_total": 2513.2924999998068,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": {
+            "start": 333,
+            "end": 666,
+            "servers": [
+              0,
+              1
+            ],
+            "resource": 0,
+            "fraction": 0.7,
+            "window": 83
+          },
+          "realized_background_area": [
+            [
+              225.9199999999988,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              227.13999999999876,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.7,
+          "injected": true
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N1000_R000.npz",
+        "scenario": "memory",
+        "score": 0.47567,
+        "metrics": {
+          "task_count": 1000,
+          "completed": 1000,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 34.767,
+          "p95_response": 50.0,
+          "avg_queue_wait": 0.3,
+          "makespan": 1123.0,
+          "observation_end": 1123.0,
+          "resource_utilization": [
+            0.6691576135351751,
+            0.02546347753830811,
+            0.048273087211973265,
+            0.08559689908773702
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.6574265360641154,
+              0.02627240541228849,
+              0.04696532232341927,
+              0.21016157015751571
+            ],
+            [
+              0.6279252003561923,
+              0.023637341719145142,
+              0.04901267045621557,
+              0.21001741716021832
+            ],
+            [
+              0.6991273374888717,
+              0.02600310072395372,
+              0.04921175029715062,
+              0.0027259323409261
+            ],
+            [
+              0.6460463045414064,
+              0.022885573026714182,
+              0.044191091642920545,
+              0.002334630473168301
+            ],
+            [
+              0.7152626892252891,
+              0.028518966809439033,
+              0.05198460134016034,
+              0.0027449453068566303
+            ]
+          ],
+          "task_count_variance": 49.440000000000005,
+          "cloud_ratio": 0.048,
+          "edge_ratio": 0.952,
+          "policy_update_ms_total": 0,
+          "decision_calls": 1000,
+          "decision_ms_mean": 2.15986350000162,
+          "decision_ms_total": 2159.86350000162,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": {
+            "start": 333,
+            "end": 666,
+            "servers": [
+              0,
+              1
+            ],
+            "resource": 3,
+            "fraction": 0.7,
+            "window": 83
+          },
+          "realized_background_area": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              233.09999999999866
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              233.09999999999866
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.7,
+          "injected": true
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N1000_R001.npz",
+        "scenario": "normal",
+        "score": 0.47344,
+        "metrics": {
+          "task_count": 1000,
+          "completed": 1000,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 34.493,
+          "p95_response": 50.0,
+          "avg_queue_wait": 0.351,
+          "makespan": 1067.0,
+          "observation_end": 1067.0,
+          "resource_utilization": [
+            0.6957300843486425,
+            0.026565546411733847,
+            0.050424804304086135,
+            0.0026624131367063526
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.7126429240862259,
+              0.025499092112277424,
+              0.05386833169915647,
+              0.002671434336211811
+            ],
+            [
+              0.6572071227741343,
+              0.02608673983955017,
+              0.04887830819681344,
+              0.002427269487806935
+            ],
+            [
+              0.7032802249297102,
+              0.029254981052483635,
+              0.05449670809559508,
+              0.0028883235473668215
+            ],
+            [
+              0.7115463917525787,
+              0.025127647851921297,
+              0.04858506386560436,
+              0.002694437728369255
+            ],
+            [
+              0.6939737582005633,
+              0.026859271202436703,
+              0.04629560966326132,
+              0.002630600583776941
+            ]
+          ],
+          "task_count_variance": 62.4,
+          "cloud_ratio": 0.045,
+          "edge_ratio": 0.955,
+          "policy_update_ms_total": 0,
+          "decision_calls": 1000,
+          "decision_ms_mean": 2.2032189999995353,
+          "decision_ms_total": 2203.2189999995353,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": null,
+          "realized_background_area": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.0,
+          "injected": false
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N1000_R001.npz",
+        "scenario": "cpu",
+        "score": 1.8493599999999975,
+        "metrics": {
+          "task_count": 1000,
+          "completed": 1000,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 65.264,
+          "p95_response": 372.9999999999991,
+          "avg_queue_wait": 26.422,
+          "makespan": 1586.0,
+          "observation_end": 1586.0,
+          "resource_utilization": [
+            0.49329886506935844,
+            0.016981774077881484,
+            0.031807211206595166,
+            0.0017016329116303173
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.5107503152585126,
+              0.013240458184111029,
+              0.02863060124842365,
+              0.0014729041276481747
+            ],
+            [
+              0.4909646910466608,
+              0.014099775630390943,
+              0.026269403639974754,
+              0.001175228298303532
+            ],
+            [
+              0.48665195460277516,
+              0.020852749849936954,
+              0.038689113153215604,
+              0.001969251256121698
+            ],
+            [
+              0.49371374527112455,
+              0.018959908090163947,
+              0.03257893189319036,
+              0.0020007360236128594
+            ],
+            [
+              0.4844136191677188,
+              0.01775597863480454,
+              0.032868006098171476,
+              0.0018900448524653219
+            ]
+          ],
+          "task_count_variance": 535.8399999999999,
+          "cloud_ratio": 0.092,
+          "edge_ratio": 0.908,
+          "policy_update_ms_total": 0,
+          "decision_calls": 1000,
+          "decision_ms_mean": 2.1464090000010856,
+          "decision_ms_total": 2146.4090000010856,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": {
+            "start": 333,
+            "end": 666,
+            "servers": [
+              0,
+              1
+            ],
+            "resource": 0,
+            "fraction": 0.7,
+            "window": 83
+          },
+          "realized_background_area": [
+            [
+              227.78999999999874,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              229.8699999999987,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.7,
+          "injected": true
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N1000_R001.npz",
+        "scenario": "memory",
+        "score": 0.47344,
+        "metrics": {
+          "task_count": 1000,
+          "completed": 1000,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 34.493,
+          "p95_response": 50.0,
+          "avg_queue_wait": 0.351,
+          "makespan": 1067.0,
+          "observation_end": 1067.0,
+          "resource_utilization": [
+            0.6957300843486425,
+            0.026565546411733847,
+            0.050424804304086135,
+            0.09004760526416658
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.7126429240862259,
+              0.025499092112277424,
+              0.05386833169915647,
+              0.2211344146548625
+            ],
+            [
+              0.6572071227741343,
+              0.02608673983955017,
+              0.04887830819681344,
+              0.2208902498064573
+            ],
+            [
+              0.7032802249297102,
+              0.029254981052483635,
+              0.05449670809559508,
+              0.0028883235473668215
+            ],
+            [
+              0.7115463917525787,
+              0.025127647851921297,
+              0.04858506386560436,
+              0.002694437728369255
+            ],
+            [
+              0.6939737582005633,
+              0.026859271202436703,
+              0.04629560966326132,
+              0.002630600583776941
+            ]
+          ],
+          "task_count_variance": 62.4,
+          "cloud_ratio": 0.045,
+          "edge_ratio": 0.955,
+          "policy_update_ms_total": 0,
+          "decision_calls": 1000,
+          "decision_ms_mean": 2.16532759999518,
+          "decision_ms_total": 2165.32759999518,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": {
+            "start": 333,
+            "end": 666,
+            "servers": [
+              0,
+              1
+            ],
+            "resource": 3,
+            "fraction": 0.7,
+            "window": 83
+          },
+          "realized_background_area": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              233.09999999999866
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              233.09999999999866
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.7,
+          "injected": true
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N1000_R002.npz",
+        "scenario": "normal",
+        "score": 0.6772299999999999,
+        "metrics": {
+          "task_count": 1000,
+          "completed": 1000,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 37.225,
+          "p95_response": 116.09999999999991,
+          "avg_queue_wait": 1.473,
+          "makespan": 1108.0,
+          "observation_end": 1108.0,
+          "resource_utilization": [
+            0.6829458483754517,
+            0.02587296719034297,
+            0.0488393893427401,
+            0.0025954884984501813
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.6814440433213009,
+              0.02651407604422385,
+              0.04708383272184118,
+              0.002592521469223829
+            ],
+            [
+              0.6630956678700366,
+              0.023802033763537907,
+              0.043165356706028855,
+              0.002667953057418762
+            ],
+            [
+              0.6920036101083034,
+              0.028618134637815904,
+              0.05403901706263527,
+              0.002667636328655239
+            ],
+            [
+              0.6963989169675078,
+              0.024354155414079426,
+              0.05009409374638998,
+              0.002431014007509024
+            ],
+            [
+              0.6817870036101099,
+              0.026076436092057783,
+              0.04981464647680519,
+              0.0026183176294440518
+            ]
+          ],
+          "task_count_variance": 34.559999999999995,
+          "cloud_ratio": 0.054,
+          "edge_ratio": 0.946,
+          "policy_update_ms_total": 0,
+          "decision_calls": 1000,
+          "decision_ms_mean": 2.0788881999992554,
+          "decision_ms_total": 2078.8881999992554,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": null,
+          "realized_background_area": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.0,
+          "injected": false
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N1000_R002.npz",
+        "scenario": "cpu",
+        "score": 2.5181099999999987,
+        "metrics": {
+          "task_count": 1000,
+          "completed": 1000,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 79.819,
+          "p95_response": 530.4999999999995,
+          "avg_queue_wait": 39.367,
+          "makespan": 1783.0,
+          "observation_end": 1783.0,
+          "resource_utilization": [
+            0.44803365114974864,
+            0.015270438661189023,
+            0.028600956796130127,
+            0.0015336252844935512
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.4516040381379714,
+              0.012864189513180031,
+              0.02260570316102081,
+              0.0012628313619742044
+            ],
+            [
+              0.4433370723499723,
+              0.010505267573752091,
+              0.021416951517106052,
+              0.0012537277034324152
+            ],
+            [
+              0.45135726303982227,
+              0.018813272558440845,
+              0.035308483952327406,
+              0.001743961434688731
+            ],
+            [
+              0.4560235558048251,
+              0.016799289373527846,
+              0.03155518388020197,
+              0.0015718476490297194
+            ],
+            [
+              0.43784632641615207,
+              0.017370174287044314,
+              0.032118461469994405,
+              0.0018357582733426858
+            ]
+          ],
+          "task_count_variance": 728.5600000000002,
+          "cloud_ratio": 0.101,
+          "edge_ratio": 0.899,
+          "policy_update_ms_total": 0,
+          "decision_calls": 1000,
+          "decision_ms_mean": 2.3289676000051713,
+          "decision_ms_total": 2328.9676000051713,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": {
+            "start": 333,
+            "end": 666,
+            "servers": [
+              0,
+              1
+            ],
+            "resource": 0,
+            "fraction": 0.7,
+            "window": 83
+          },
+          "realized_background_area": [
+            [
+              231.5499999999987,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              228.79999999999873,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.7,
+          "injected": true
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N1000_R002.npz",
+        "scenario": "memory",
+        "score": 0.6772299999999999,
+        "metrics": {
+          "task_count": 1000,
+          "completed": 1000,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 37.225,
+          "p95_response": 116.09999999999991,
+          "avg_queue_wait": 1.473,
+          "makespan": 1108.0,
+          "observation_end": 1108.0,
+          "resource_utilization": [
+            0.6829458483754517,
+            0.02587296719034297,
+            0.0488393893427401,
+            0.08674711304718666
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.6814440433213009,
+              0.02651407604422385,
+              0.04708383272184118,
+              0.21297158284106513
+            ],
+            [
+              0.6630956678700366,
+              0.023802033763537907,
+              0.043165356706028855,
+              0.2130470144292599
+            ],
+            [
+              0.6920036101083034,
+              0.028618134637815904,
+              0.05403901706263527,
+              0.002667636328655239
+            ],
+            [
+              0.6963989169675078,
+              0.024354155414079426,
+              0.05009409374638998,
+              0.002431014007509024
+            ],
+            [
+              0.6817870036101099,
+              0.026076436092057783,
+              0.04981464647680519,
+              0.0026183176294440518
+            ]
+          ],
+          "task_count_variance": 34.559999999999995,
+          "cloud_ratio": 0.054,
+          "edge_ratio": 0.946,
+          "policy_update_ms_total": 0,
+          "decision_calls": 1000,
+          "decision_ms_mean": 2.1142809999996643,
+          "decision_ms_total": 2114.2809999996643,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": {
+            "start": 333,
+            "end": 666,
+            "servers": [
+              0,
+              1
+            ],
+            "resource": 3,
+            "fraction": 0.7,
+            "window": 83
+          },
+          "realized_background_area": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              233.09999999999866
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              233.09999999999866
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.7,
+          "injected": true
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N2000_R000.npz",
+        "scenario": "normal",
+        "score": 0.479825,
+        "metrics": {
+          "task_count": 2000,
+          "completed": 2000,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 35.0175,
+          "p95_response": 50.0,
+          "avg_queue_wait": 0.465,
+          "makespan": 2129.0,
+          "observation_end": 2129.0,
+          "resource_utilization": [
+            0.7149760450915938,
+            0.027246251786162478,
+            0.049483369372076993,
+            0.002617917873412965
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.7203334899013627,
+              0.02831629363644892,
+              0.05002923123968974,
+              0.0026324133182010355
+            ],
+            [
+              0.6905495537811182,
+              0.025296580267167537,
+              0.04962337856895244,
+              0.0024605899224142817
+            ],
+            [
+              0.7343447627994358,
+              0.028636373587411897,
+              0.05040468839455138,
+              0.0026350368235490834
+            ],
+            [
+              0.7220056364490414,
+              0.026935255976843615,
+              0.0506659262391547,
+              0.0027068783515453226
+            ],
+            [
+              0.7076467825270117,
+              0.027046755462940438,
+              0.04669362241803671,
+              0.002654670951355101
+            ]
+          ],
+          "task_count_variance": 66.56000000000002,
+          "cloud_ratio": 0.0455,
+          "edge_ratio": 0.9545,
+          "policy_update_ms_total": 0,
+          "decision_calls": 2000,
+          "decision_ms_mean": 2.768714350002597,
+          "decision_ms_total": 5537.428700005194,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": null,
+          "realized_background_area": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.0,
+          "injected": false
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N2000_R000.npz",
+        "scenario": "cpu",
+        "score": 3.0271349999999995,
+        "metrics": {
+          "task_count": 2000,
+          "completed": 2000,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 90.3705,
+          "p95_response": 645.2999999999997,
+          "avg_queue_wait": 51.018,
+          "makespan": 3096.0,
+          "observation_end": 3096.0,
+          "resource_utilization": [
+            0.5174709302325604,
+            0.017750200578921176,
+            0.03232958156787866,
+            0.0017115593284832715
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.5312596899224833,
+              0.015894814477713067,
+              0.02758246545875321,
+              0.001484622134479976
+            ],
+            [
+              0.5152810077519386,
+              0.013881965798708,
+              0.02769837367290066,
+              0.0013892812696834687
+            ],
+            [
+              0.5179780361757121,
+              0.020270095193023283,
+              0.03760470008074946,
+              0.001847119004565892
+            ],
+            [
+              0.5175904392764893,
+              0.018853705253779076,
+              0.035372666596628084,
+              0.0019186104201356568
+            ],
+            [
+              0.5052454780361788,
+              0.01985042217138244,
+              0.03338970203036188,
+              0.0019181638135513646
+            ]
+          ],
+          "task_count_variance": 1729.0399999999997,
+          "cloud_ratio": 0.0935,
+          "edge_ratio": 0.9065,
+          "policy_update_ms_total": 0,
+          "decision_calls": 2000,
+          "decision_ms_mean": 2.3767401499998186,
+          "decision_ms_total": 4753.480299999637,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": {
+            "start": 666,
+            "end": 1332,
+            "servers": [
+              0,
+              1
+            ],
+            "resource": 0,
+            "fraction": 0.7,
+            "window": 166
+          },
+          "realized_background_area": [
+            [
+              462.1399999999949,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              460.959999999995,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.7,
+          "injected": true
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N2000_R000.npz",
+        "scenario": "memory",
+        "score": 0.479825,
+        "metrics": {
+          "task_count": 2000,
+          "completed": 2000,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 35.0175,
+          "p95_response": 50.0,
+          "avg_queue_wait": 0.465,
+          "makespan": 2129.0,
+          "observation_end": 2129.0,
+          "resource_utilization": [
+            0.7149760450915938,
+            0.027246251786162478,
+            0.049483369372076993,
+            0.09020833591004991
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.7203334899013627,
+              0.02831629363644892,
+              0.05002923123968974,
+              0.22160845840979262
+            ],
+            [
+              0.6905495537811182,
+              0.025296580267167537,
+              0.04962337856895244,
+              0.2214366350140074
+            ],
+            [
+              0.7343447627994358,
+              0.028636373587411897,
+              0.05040468839455138,
+              0.0026350368235490834
+            ],
+            [
+              0.7220056364490414,
+              0.026935255976843615,
+              0.0506659262391547,
+              0.0027068783515453226
+            ],
+            [
+              0.7076467825270117,
+              0.027046755462940438,
+              0.04669362241803671,
+              0.002654670951355101
+            ]
+          ],
+          "task_count_variance": 66.56000000000002,
+          "cloud_ratio": 0.0455,
+          "edge_ratio": 0.9545,
+          "policy_update_ms_total": 0,
+          "decision_calls": 2000,
+          "decision_ms_mean": 2.660308899998654,
+          "decision_ms_total": 5320.617799997308,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": {
+            "start": 666,
+            "end": 1332,
+            "servers": [
+              0,
+              1
+            ],
+            "resource": 3,
+            "fraction": 0.7,
+            "window": 166
+          },
+          "realized_background_area": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              466.1999999999949
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              466.1999999999949
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.7,
+          "injected": true
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N2000_R001.npz",
+        "scenario": "normal",
+        "score": 0.645805,
+        "metrics": {
+          "task_count": 2000,
+          "completed": 2000,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 35.67,
+          "p95_response": 113.0,
+          "avg_queue_wait": 0.6605,
+          "makespan": 2137.0,
+          "observation_end": 2137.0,
+          "resource_utilization": [
+            0.7038483855872741,
+            0.027043492721282147,
+            0.0503973153164353,
+            0.0026582099188878854
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.7078942442676663,
+              0.02638696018109503,
+              0.04656250838231206,
+              0.0024630934987576094
+            ],
+            [
+              0.6721619092185303,
+              0.024892159539541478,
+              0.04658335548226496,
+              0.00251147265856808
+            ],
+            [
+              0.73507253158634,
+              0.02864728600645758,
+              0.05463473392569472,
+              0.002851164427009833
+            ],
+            [
+              0.6856247075339265,
+              0.02807493016682259,
+              0.05332135488455786,
+              0.002627342764604592
+            ],
+            [
+              0.7184885353299073,
+              0.027216127712494056,
+              0.050884623907346875,
+              0.002837976245499315
+            ]
+          ],
+          "task_count_variance": 305.6,
+          "cloud_ratio": 0.0525,
+          "edge_ratio": 0.9475,
+          "policy_update_ms_total": 0,
+          "decision_calls": 2000,
+          "decision_ms_mean": 3.445376549999196,
+          "decision_ms_total": 6890.753099998392,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": null,
+          "realized_background_area": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.0,
+          "injected": false
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N2000_R001.npz",
+        "scenario": "cpu",
+        "score": 2.8499499999999984,
+        "metrics": {
+          "task_count": 2000,
+          "completed": 2000,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 87.6585,
+          "p95_response": 594.7499999999993,
+          "avg_queue_wait": 48.649,
+          "makespan": 3094.0,
+          "observation_end": 3094.0,
+          "resource_utilization": [
+            0.5139411764705905,
+            0.017924111264389128,
+            0.033189356217912684,
+            0.0017612713250612134
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.5250355526826138,
+              0.015137798485455704,
+              0.027998907937362573,
+              0.0014797602928393629
+            ],
+            [
+              0.506173238526183,
+              0.014746709551389832,
+              0.02574573781241129,
+              0.0014918995688881665
+            ],
+            [
+              0.5241208791208808,
+              0.020619625864576437,
+              0.03996774991205533,
+              0.0020107406126050444
+            ],
+            [
+              0.5008661926308997,
+              0.020376246904169403,
+              0.03760973707414668,
+              0.0018829304492824829
+            ],
+            [
+              0.5135100193923748,
+              0.018740175516354266,
+              0.034624648353587556,
+              0.0019410257016910105
+            ]
+          ],
+          "task_count_variance": 2574.8,
+          "cloud_ratio": 0.0925,
+          "edge_ratio": 0.9075,
+          "policy_update_ms_total": 0,
+          "decision_calls": 2000,
+          "decision_ms_mean": 2.945385500002658,
+          "decision_ms_total": 5890.771000005316,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": {
+            "start": 666,
+            "end": 1332,
+            "servers": [
+              0,
+              1
+            ],
+            "resource": 0,
+            "fraction": 0.7,
+            "window": 166
+          },
+          "realized_background_area": [
+            [
+              464.5199999999949,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              458.359999999995,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.7,
+          "injected": true
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N2000_R001.npz",
+        "scenario": "memory",
+        "score": 0.645805,
+        "metrics": {
+          "task_count": 2000,
+          "completed": 2000,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 35.67,
+          "p95_response": 113.0,
+          "avg_queue_wait": 0.6605,
+          "makespan": 2137.0,
+          "observation_end": 2137.0,
+          "resource_utilization": [
+            0.7038483855872741,
+            0.027043492721282147,
+            0.0503973153164353,
+            0.08992072746685195
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.7078942442676663,
+              0.02638696018109503,
+              0.04656250838231206,
+              0.22061938736866785
+            ],
+            [
+              0.6721619092185303,
+              0.024892159539541478,
+              0.04658335548226496,
+              0.22066776652847817
+            ],
+            [
+              0.73507253158634,
+              0.02864728600645758,
+              0.05463473392569472,
+              0.002851164427009833
+            ],
+            [
+              0.6856247075339265,
+              0.02807493016682259,
+              0.05332135488455786,
+              0.002627342764604592
+            ],
+            [
+              0.7184885353299073,
+              0.027216127712494056,
+              0.050884623907346875,
+              0.002837976245499315
+            ]
+          ],
+          "task_count_variance": 305.6,
+          "cloud_ratio": 0.0525,
+          "edge_ratio": 0.9475,
+          "policy_update_ms_total": 0,
+          "decision_calls": 2000,
+          "decision_ms_mean": 2.8859017000021367,
+          "decision_ms_total": 5771.8034000042735,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": {
+            "start": 666,
+            "end": 1332,
+            "servers": [
+              0,
+              1
+            ],
+            "resource": 3,
+            "fraction": 0.7,
+            "window": 166
+          },
+          "realized_background_area": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              466.1999999999949
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              466.1999999999949
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.7,
+          "injected": true
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N2000_R002.npz",
+        "scenario": "normal",
+        "score": 0.6530499999999998,
+        "metrics": {
+          "task_count": 2000,
+          "completed": 2000,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 36.378,
+          "p95_response": 111.09999999999991,
+          "avg_queue_wait": 1.152,
+          "makespan": 2197.0,
+          "observation_end": 2197.0,
+          "resource_utilization": [
+            0.682649066909423,
+            0.025937912247938122,
+            0.04944516565063632,
+            0.0025753361150550784
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.6890487027765139,
+              0.026146907326809323,
+              0.05035407109103344,
+              0.002602455696490663
+            ],
+            [
+              0.6748247610377781,
+              0.02353063712926722,
+              0.05009569932714618,
+              0.0024412901495311817
+            ],
+            [
+              0.667692307692308,
+              0.02630915407410101,
+              0.04635542294838396,
+              0.002583337828334104
+            ],
+            [
+              0.6843878015475654,
+              0.026722597916704657,
+              0.04997522460714615,
+              0.0026293727847883624
+            ],
+            [
+              0.6972917614929495,
+              0.02698026479280839,
+              0.050445410279471886,
+              0.0026202241161310817
+            ]
+          ],
+          "task_count_variance": 43.76,
+          "cloud_ratio": 0.052,
+          "edge_ratio": 0.948,
+          "policy_update_ms_total": 0,
+          "decision_calls": 2000,
+          "decision_ms_mean": 2.3383952000014006,
+          "decision_ms_total": 4676.790400002801,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": null,
+          "realized_background_area": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.0,
+          "injected": false
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N2000_R002.npz",
+        "scenario": "cpu",
+        "score": 3.0117949999999962,
+        "metrics": {
+          "task_count": 2000,
+          "completed": 2000,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 91.9465,
+          "p95_response": 628.6499999999985,
+          "avg_queue_wait": 52.0705,
+          "makespan": 3097.0,
+          "observation_end": 3097.0,
+          "resource_utilization": [
+            0.5131288343558313,
+            0.017513877531327077,
+            0.03339499337392569,
+            0.0017419651685812048
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.524375201808205,
+              0.015008595874717515,
+              0.02873279972231166,
+              0.0015428786587116487
+            ],
+            [
+              0.5167872134323566,
+              0.013799011172747823,
+              0.027936593507504017,
+              0.001350163305150146
+            ],
+            [
+              0.4947885050048466,
+              0.019766759389990226,
+              0.03575739435343884,
+              0.001887389847345813
+            ],
+            [
+              0.5103035195350378,
+              0.020097944659347694,
+              0.038362487028059424,
+              0.0019809716089215362
+            ],
+            [
+              0.5193897319987107,
+              0.018897076559832124,
+              0.03618569225831449,
+              0.0019484224227768797
+            ]
+          ],
+          "task_count_variance": 2308.6400000000003,
+          "cloud_ratio": 0.0985,
+          "edge_ratio": 0.9015,
+          "policy_update_ms_total": 0,
+          "decision_calls": 2000,
+          "decision_ms_mean": 2.290859500002284,
+          "decision_ms_total": 4581.719000004568,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": {
+            "start": 666,
+            "end": 1332,
+            "servers": [
+              0,
+              1
+            ],
+            "resource": 0,
+            "fraction": 0.7,
+            "window": 166
+          },
+          "realized_background_area": [
+            [
+              459.799999999995,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              466.13999999999487,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.7,
+          "injected": true
+        }
+      },
+      {
+        "instance": "F:\\Academic Research\\TaskScheduling-EoH--main1\\benchmark\\edge_cloud\\instances_task_sweep_v2\\eua_dataset\\validation\\N2000_R002.npz",
+        "scenario": "memory",
+        "score": 0.6530499999999998,
+        "metrics": {
+          "task_count": 2000,
+          "completed": 2000,
+          "infeasible": 0,
+          "unfinished": 0,
+          "completion_rate": 1.0,
+          "avg_response": 36.378,
+          "p95_response": 111.09999999999991,
+          "avg_queue_wait": 1.152,
+          "makespan": 2197.0,
+          "observation_end": 2197.0,
+          "resource_utilization": [
+            0.682649066909423,
+            0.025937912247938122,
+            0.04944516565063632,
+            0.08745471708911066
+          ],
+          "per_server_resource_utilization": [
+            [
+              0.6890487027765139,
+              0.026146907326809323,
+              0.05035407109103344,
+              0.21480090813162964
+            ],
+            [
+              0.6748247610377781,
+              0.02353063712926722,
+              0.05009569932714618,
+              0.21463974258467017
+            ],
+            [
+              0.667692307692308,
+              0.02630915407410101,
+              0.04635542294838396,
+              0.002583337828334104
+            ],
+            [
+              0.6843878015475654,
+              0.026722597916704657,
+              0.04997522460714615,
+              0.0026293727847883624
+            ],
+            [
+              0.6972917614929495,
+              0.02698026479280839,
+              0.050445410279471886,
+              0.0026202241161310817
+            ]
+          ],
+          "task_count_variance": 43.76,
+          "cloud_ratio": 0.052,
+          "edge_ratio": 0.948,
+          "policy_update_ms_total": 0,
+          "decision_calls": 2000,
+          "decision_ms_mean": 2.5630993500019486,
+          "decision_ms_total": 5126.198700003897,
+          "rejected_actions": 0
+        },
+        "pressure": {
+          "requested": {
+            "start": 666,
+            "end": 1332,
+            "servers": [
+              0,
+              1
+            ],
+            "resource": 3,
+            "fraction": 0.7,
+            "window": 166
+          },
+          "realized_background_area": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              466.1999999999949
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              466.1999999999949
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "max_realized_fraction": 0.7,
+          "injected": true
+        }
+      }
+    ]
+  },
+  "checkpoint_sha256": "7843f91a3c2bca0c4792f58219447bdac71028873370392edf1cc736dbde13ad",
+  "checkpoint": "train\\outputs_fdedge\\seed_2026\\eua_dataset\\fdedge\\fdedge.pt",
+  "original_paper_results_reproduced": false
+}

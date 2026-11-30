@@ -1,0 +1,18 @@
+{
+  "capacities": [[1,1,1,1],[1,1,1,1],[1,1,1,1],[1,1,1,1],[1,1,1,1]],
+  "speeds": [1,1,1,1,1],
+  "cloud_enabled": true,
+  "cloud_slots": 2,
+  "cloud_speed": 1,
+  "network_delay": 100,
+  "service_model": "fixed_duration",
+  "control_interval": 1,
+  "observation_delay": 0,
+  "observation_noise": 0,
+  "observation_missing": 0,
+  "time_scale": 100,
+  "horizon": null,
+  "max_events": 200000,
+  "seed": 2026,
+  "time_unit": "unverified_simulation_unit"
+}
